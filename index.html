@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formularz</title>
+</head>
+<body>
+    <form type="/submit">
+        <lable>Imie:</lable>
+        <input type="text" name="name" maxlength="30" pattern="[A-Za-z]+" required value="Jan">
+        <br><br>
+        <label>Numer ID</label>
+        <input type="text" name="id" value="1" readonly>
+        <br><br>
+        <label>Wiek:</label>
+        <input type="number" name="age" min="18" max="99" step="1" required>
+        <br><br>
+        <label>Miasto:</label>
+        <input type="text" name="miasto" size="20">
+        <br><br>
+        <label>Oświadczam że zapoznałem się</label>
+        <input type="checkbox" name="regulamin" checked>
+        <br><br>
+        <label>Płeć</label>
+        <input type="radio" name="płeć" value="male" checked>Mężczyzna
+        <input type="radio" name="płeć" value="female">Kobieta
+        <br><br>
+        <label>Nieaktywne pole:</label>
+        <input type="text" name="pole"value="Nie mozna edytować" disabled>
+        <br><br>
+        <input type="submit" value="Wyślij">
+    </form>
+    
+</body>
+</html>
